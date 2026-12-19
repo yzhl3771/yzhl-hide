@@ -1,3 +1,3 @@
-version=2026.12.19-7
-script=cloud/2026.12.19-7/main.sh
+version=2026.12.19-8
+script=cloud/2026.12.19-8/main.sh
 sha256=a34939e879d04c88fc2760d214a546bfd880f695a9a5354a27dfff9fe7812551
