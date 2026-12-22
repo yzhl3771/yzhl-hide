@@ -1,4 +1,4 @@
-version=2026.12.22-6
-script=cloud/2026.12.22-6/main.sh
-sha256=d605971c979fd59fc0dedd1d7e3b0ec00ba1a4f1eef712da619828add1e754b7
+version=2026.12.22-7
+script=cloud/2026.12.22-7/main.sh
+sha256=c5fcd20542cffd4aab1eab6ffa496a45ae1f0291d46381080ed9a317c0ef773f
 nav_sha=f58f171f86b125a464e7bec20f40037e99a3d6af44c794f6fc5f973b5bb79a3d
